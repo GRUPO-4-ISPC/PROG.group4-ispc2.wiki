@@ -6,7 +6,7 @@ Durante la ceremonia Retro utilizamos un tablero para que cada uno pueda dejar s
 
 #### ¿Qué podemos mejorar?
 
-- Podemos mejorar la comunicación en cuanto a la designación de tareas, lo cual nos puede permitir organizar mejor el tiempo y evitar la procastinación 
+- Podemos mejorar la comunicación en cuanto a la designación de tareas, lo cual nos puede permitir organizar mejor el tiempo y evitar la procrastinación
 para poder llegar al cierre de actividades sin trabajar bajo presión. 
 Consideramos que faltó mejorar la vinculación entre nosotros debido a que notamos que algunos compañeros no participaban en las dinámicas y directamente abandonaron el equipo intempestivamente. 
 
