@@ -1,1 +1,1 @@
-TODO conclusiones de la reto
+TODO conclusiones de la retro
