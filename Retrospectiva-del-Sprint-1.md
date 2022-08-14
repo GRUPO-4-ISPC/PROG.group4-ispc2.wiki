@@ -2,7 +2,7 @@ Durante la ceremonia Retro utilizamos un tablero para que cada uno pueda dejar s
 
 #### ¿Qué salió bien?
 
-- La colaboración entre los miembros del equipo es un gran punto a destacar debido a que nos ayudó a no estancarnos y a llevar adelante las actividades propuestas durante el sprint. El estar en grupos reducimos creemos que habilita una comunicación más directa, hace que estemos más vinculados como equipo  y nos ayuda a la participación de todos por igual. 
+- La colaboración entre los miembros del equipo es un gran punto a destacar debido a que nos ayudó a no estancarnos y a llevar adelante las actividades propuestas durante el sprint. El estar en grupos reducimos creemos que habilita una comunicación más directa, ayuda a que estemos más vinculados como equipo  y nos ayuda a la participación de todos por igual. 
 
 #### ¿Qué podemos mejorar?
 
