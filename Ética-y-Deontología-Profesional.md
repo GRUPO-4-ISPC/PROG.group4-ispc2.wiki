@@ -1,6 +1,6 @@
 Preguntas y respuestas del caso practico planteado en la valoración final del modulo Programador:
 
-#### 1. Comenta y/o fundamenta: ¿consideras que se ha cometido alguna infracción o algún delito?.
+#### 1. Comenta y/o fundamenta: ¿consideras que se ha cometido alguna infracción o algún delito?
 - A nuestro parecer si se ha cometido un delito. 
 
 #### 2. Si la respuesta a la pregunta anterior fue contestada afirmativamente, responde: ¿Qué leyes, decretos y/o normas aprendidas pueden haber sido vulneradas?
